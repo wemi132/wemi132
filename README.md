@@ -2,7 +2,7 @@
 
 I build software and keep the systems under it running — web platforms, business tools, and the servers, networks and devices behind them. I've supported production systems inside a bank and at a systems integrator, and I write the code in my own time. Based in Lilongwe, Malawi.
 
-[Email me](mailto:chigonyirenda228@gmail.com) · [LinkedIn](https://www.linkedin.com/in/chigomezgo-nyirenda) · `https://cemi.mglobal.co.za` · `https://mglobal.co.za`
+[Email me](mailto:chigonyirenda228@gmail.com) · [LinkedIn](https://www.linkedin.com/in/chigomezgo-nyirenda-198a80370/) · [GitHub](https://github.com/wemi132) · `https://cemi.mglobal.co.za` · `https://mglobal.co.za`
 
 ## CEMI
 
